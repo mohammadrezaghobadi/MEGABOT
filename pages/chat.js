@@ -1,8 +1,14 @@
 import React from 'react'
 
+import {Chatting,Modal} from './../Components/Chat/index';
+
 const chat = () => {
   return (
-    <div>chat</div>
+    <div>
+      <Chatting />
+      <Modal />
+      <script type='module' src='script.js'></script>
+    </div>
   )
 }
 

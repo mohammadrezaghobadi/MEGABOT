@@ -47,23 +47,23 @@ window.addEventListener('load', () => {
 /*===================== 
 02. Tap To Top Js 
 ==========================*/
-const tapTopBtn = document.querySelector(".tap-to-top-button")
-const tapTopTopBox = document.querySelector(".tap-to-top-box")
-tapTopBtn ? .addEventListener("click", function() {
-    window.scroll({
-        top: 0,
-        behavior: 'smooth'
-    });
-})
-if (tapTopTopBox) {
-    window.onscroll = function() {
-        if (pageYOffset >= 1000) {
-            tapTopTopBox.classList.remove("hide")
-        } else {
-            tapTopTopBox.classList.add("hide")
-        }
-    }
-}
+// const tapTopBtn = document.querySelector(".tap-to-top-button")
+// const tapTopTopBox = document.querySelector(".tap-to-top-box")
+// tapTopBtn ? addEventListener("click", function() {
+//     window.scroll({
+//         top: 0,
+//         behavior: 'smooth'
+//     });
+// })
+//  : 
+// window.onscroll = function() {
+//     if (pageYOffset >= 1000) {
+//         tapTopTopBox.classList.remove("hide")
+//     } else {
+//         tapTopTopBox.classList.add("hide")
+//     }
+// }
+
 
 /*======================================
 ========================================
